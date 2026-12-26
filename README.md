@@ -2,7 +2,7 @@
 
 Windows PC 1台で、EtherCATスレーブ機器の動作確認、情報の読み出し、EEPROMの読み書きができるツールです。
 
-**[ダウンロード（最新版）](https://github.com/ArtifactNoise/EtherCAT_Checker/releases)** ｜ [使い方](docs/EtherCATチェッカー_使い方.md) ｜ [使い方（PDF）](docs/EtherCATチェッカー_使い方.pdf) ｜ [お問い合わせ](https://www.artifactnoise.com/contact.html)
+**[ダウンロード（最新版）](https://github.com/ArtifactNoise/EtherCAT_Checker/releases)** ｜ [Npcapのインストール方法](docs/EtherCATチェッカー_使い方.md#npcapのインストール) ｜ [使い方](docs/EtherCATチェッカー_使い方.md) ｜ [使い方（PDF）](docs/EtherCATチェッカー_使い方.pdf) ｜ [お問い合わせ](https://www.artifactnoise.com/contact.html)
 
 ![メイン画面](docs/images/readme_main.png)
 
@@ -37,9 +37,28 @@ Windows PC 1台で、EtherCATスレーブ機器の動作確認、情報の読み
 
 - Windows 10 / 11（64bit）
 - 有線LANポート（スレーブと直接つなぎます）
-- [Npcap](https://npcap.com)（インストール時に「WinPcap API-compatible Mode」にチェック）
+- Npcap（通信用の無料ソフト。初回だけ[インストール](#npcapのインストール初回だけ)します）
+
+## Npcapのインストール（初回だけ）
+
+EtherCAT チェッカーは、通信にNpcapを使います。**ZIPには入っていないため、先にインストールしてください。** 入っていない場合は、起動時にお知らせが出ます。
+
+1. [Npcapの公式サイト](https://npcap.com/#download)を開き、「**Npcap x.xx installer**」をダウンロードします（x.xxはバージョン番号）。
+2. ダウンロードしたファイルを開きます。確認画面が出たら、発行元が「Nmap Software LLC」であることを確かめて「**はい**」を押します。
+3. 使用許諾を読み、同意する場合は「**I Agree**」を押します。
+4. 「**Install Npcap in WinPcap API-compatible Mode**」にチェックが入っていることを確認し、「**Install**」を押します。
+
+   ![Npcapのオプション画面](docs/images/npcap_4_options.png)
+
+5. 「Completed」と出たら「**Next**」、次の画面で「**Finish**」を押します。パソコンの再起動は不要です。
+
+📖 **[すべての画面写真付きの説明はこちら](docs/EtherCATチェッカー_使い方.md#npcapのインストール)**
+
+※ 無料版のNpcapは、原則5台までなどの利用条件があります。詳しくは公式サイトの使用許諾を確認してください。
 
 ## 使い始める
+
+先に[Npcapをインストール](#npcapのインストール初回だけ)しておいてください。
 
 1. [リリースのページ](https://github.com/ArtifactNoise/EtherCAT_Checker/releases)から、`EtherCatChecker-v….zip` をダウンロードします。
 2. ZIPを右クリックし、「すべて展開」を選びます。
