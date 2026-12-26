@@ -1,0 +1,38 @@
+﻿EtherCAT チェッカー 利用条件
+
+Copyright (C) 2026 ArtifactNoise合同会社
+
+1. 利用
+   本ソフトウェアは、個人・法人を問わず、業務での利用も含めて無償で利用できます。
+   「（有料）」と表示された機能は、この版ではデモ表示だけです。ご利用には別途契約が必要です。
+
+2. 再配布
+   同じ会社や団体の中では、自由に複製して共有できます。
+   それ以外への再配布や販売、他の製品への組み込みは、事前に当社へご連絡ください。
+
+3. 第三者のソフトウェア
+   本ソフトウェアに含まれる第三者のソフトウェアには、THIRD-PARTY-LICENSES.txt に
+   記載した、それぞれの条件が適用されます。本利用条件は、それらの条件で認められた
+   権利を制限しません。
+
+4. 無保証と免責
+   本ソフトウェアは「現状のまま」で、明示であるか暗黙であるかを問わず、何らの保証もなく
+   提供されます。ここでいう保証には、商品性、特定の目的への適合性、権利非侵害についての
+   保証を含みますが、それらに限りません。
+   著作権者は、契約、不法行為、その他いかなる原因によるかを問わず、本ソフトウェア、または
+   本ソフトウェアの使用やその他の取り扱いによって生じる、一切の請求、損害、その他の義務に
+   ついて責任を負いません。ただし、法令により免責が認められない場合を除きます。
+
+   EEPROMの書き換えは、機器の故障や予期しない動作につながることがあります。
+   対象の機器と周囲の安全を確かめたうえで、利用者の責任でお使いください。
+
+   (参考: 英文)
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE, EXCEPT WHERE SUCH EXCLUSION IS NOT PERMITTED BY APPLICABLE LAW.
+
+お問い合わせ: https://www.artifactnoise.com/contact.html
