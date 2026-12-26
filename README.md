@@ -2,7 +2,10 @@
 
 Windows PC 1台で、EtherCATスレーブ機器の動作確認、情報の読み出し、EEPROMの読み書きができるツールです。
 
-**[ダウンロード（最新版）](https://github.com/ArtifactNoise/EtherCAT_Checker/releases)** ｜ [Npcapのインストール方法](docs/EtherCATチェッカー_使い方.md#npcapのインストール) ｜ [使い方](docs/EtherCATチェッカー_使い方.md) ｜ [使い方（PDF）](docs/EtherCATチェッカー_使い方.pdf) ｜ [お問い合わせ](https://www.artifactnoise.com/contact.html)
+1. **[Npcapのインストール方法](docs/EtherCATチェッカー_使い方.md#npcapのインストール)**（初回だけ。先に入れてください）
+2. **[ダウンロード（最新版）](https://github.com/ArtifactNoise/EtherCAT_Checker/releases)**
+
+[使い方](docs/EtherCATチェッカー_使い方.md) ｜ [使い方（PDF）](docs/EtherCATチェッカー_使い方.pdf) ｜ [お問い合わせ](https://www.artifactnoise.com/contact.html)
 
 ![メイン画面](docs/images/readme_main.png)
 
